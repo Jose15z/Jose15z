@@ -65,8 +65,8 @@ Reviewing other people's code professionally taught me to read critically, expla
 ```mermaid
 timeline
     title Path so far
-    2025 : First-semester game, Al Rescate (Unity · C#)
-         : Started independent software development
+    2024 : Early 2024 · First-semester game, Al Rescate (Unity · C#)
+    2025 : Started independent software development
          : Apr · AI Code Reviewer & Model Evaluator at Outlier AI (Scale AI)
     2026 : Shipped MacroMate, CouplesTracker and SGA to production
          : BikeGO, Tech Park UQ and Drift Detector
@@ -221,7 +221,7 @@ My first-semester game, and the project where programming became something I cou
 | 10 C# scripts | Windows & Android | 2D multi-level platformer |
 | :-: | :-: | :-: |
 
-`C#` `Unity` · First semester, 2025 · **[Code](https://github.com/Jose15z/AlRescate-UnaAventuraCanina)**
+`C#` `Unity` · First semester, early 2024 · **[Code](https://github.com/Jose15z/AlRescate-UnaAventuraCanina)**
 </details>
 
 <p align="center"><a href="https://jose15z.vercel.app/#work"><b>→ Read the full case studies on my portfolio</b></a></p>

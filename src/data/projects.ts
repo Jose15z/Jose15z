@@ -375,7 +375,7 @@ export const projects: Project[] = [
     category: { en: "Game Development · Unity · C#", es: "Videojuegos · Unity · C#" },
     filters: ["game"],
     featured: true,
-    year: "2025",
+    year: "2024",
     context: { en: "First-semester project, Universidad del Quindío", es: "Proyecto de primer semestre, Universidad del Quindío" },
     role: { en: "Gameplay programming and level logic", es: "Programación de gameplay y lógica de niveles" },
     tagline: {

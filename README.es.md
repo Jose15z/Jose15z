@@ -65,8 +65,8 @@ Revisar código de otros de forma profesional me enseñó a leer con criterio, e
 ```mermaid
 timeline
     title El camino hasta ahora
-    2025 : Primer videojuego, Al Rescate (Unity · C#)
-         : Inicio del desarrollo de software independiente
+    2024 : Inicios de 2024 · Primer videojuego, Al Rescate (Unity · C#)
+    2025 : Inicio del desarrollo de software independiente
          : Abr · Revisor de código con IA y evaluador de modelos en Outlier AI (Scale AI)
     2026 : MacroMate, CouplesTracker y SGA en producción
          : BikeGO, Tech Park UQ y Drift Detector
@@ -221,7 +221,7 @@ Mi juego de primer semestre, y el proyecto donde programar se volvió algo que p
 | 10 scripts de C# | Windows y Android | Plataformas 2D con varios niveles |
 | :-: | :-: | :-: |
 
-`C#` `Unity` · Primer semestre, 2025 · **[Código](https://github.com/Jose15z/AlRescate-UnaAventuraCanina)**
+`C#` `Unity` · Primer semestre, inicios de 2024 · **[Código](https://github.com/Jose15z/AlRescate-UnaAventuraCanina)**
 </details>
 
 <p align="center"><a href="https://jose15z.vercel.app/#work"><b>→ Lee los casos de estudio completos en mi portafolio</b></a></p>

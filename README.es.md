@@ -246,41 +246,7 @@ Mi juego de primer semestre, y el proyecto donde programar se volvió algo que p
 <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity">
 </p>
 
-```mermaid
-mindmap
-  root((Jose Manuel))
-    Lenguajes
-      Java
-      Python
-      TypeScript
-      JavaScript
-      C#
-      Elixir · curso
-    Backend
-      Spring Boot
-      FastAPI
-      APIs REST
-      Auth · JWT · tokens
-      Diseño guiado por el dominio
-    Frontend
-      React
-      HTML y CSS
-    Bases de datos
-      PostgreSQL
-      Neon
-      Flyway
-      H2 / SQLite
-    Herramientas e infra
-      Docker
-      Git y GitHub
-      Vercel · Render
-      JUnit y Testcontainers
-    IA y datos
-      Gemini API
-      Evaluación de LLM
-      Prompt engineering
-      Monitoreo de datos
-```
+<img src=".github/profile/skills.es.svg" alt="Habilidades agrupadas en lenguajes, backend, frontend y videojuegos, bases de datos, herramientas e infra, e IA y datos, con una barra que muestra cuántos de mis 7 proyectos usan cada una" width="100%">
 
 <details>
 <summary><b>Dónde uso cada habilidad</b></summary>

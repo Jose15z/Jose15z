@@ -246,41 +246,7 @@ My first-semester game, and the project where programming became something I cou
 <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity">
 </p>
 
-```mermaid
-mindmap
-  root((Jose Manuel))
-    Languages
-      Java
-      Python
-      TypeScript
-      JavaScript
-      C#
-      Elixir · coursework
-    Backend
-      Spring Boot
-      FastAPI
-      REST APIs
-      Auth · JWT · tokens
-      Domain-Driven Design
-    Frontend
-      React
-      HTML & CSS
-    Databases
-      PostgreSQL
-      Neon
-      Flyway
-      H2 / SQLite
-    Tools & Infra
-      Docker
-      Git & GitHub
-      Vercel · Render
-      JUnit & Testcontainers
-    AI & Data
-      Gemini API
-      LLM evaluation
-      Prompt engineering
-      Data monitoring
-```
+<img src=".github/profile/skills.svg" alt="Skills grouped into languages, backend, frontend and games, databases, tools and infra, and AI and data, with a bar showing how many of my 7 portfolio projects use each one" width="100%">
 
 <details>
 <summary><b>Where each skill is used</b></summary>

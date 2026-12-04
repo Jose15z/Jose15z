@@ -1,36 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Jose Manuel Rodriguez Ospina — Portfolio
 
-## Getting Started
+Personal portfolio built with Next.js 16 (App Router, Cache Components), React 19, TypeScript, Tailwind CSS 4, Motion, Lenis and Lucide.
 
-First, run the development server:
+## Run locally
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev        # http://localhost:3000
+npm run build      # production build
+npm run lint
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Where to edit content
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| What | File |
+| --- | --- |
+| Name, email, links, resume path, site URL | `src/lib/site.ts` |
+| Interface copy (EN/ES) | `src/data/translations.ts` |
+| Projects and case studies | `src/data/projects.ts` |
+| Experience and education | `src/data/experience.ts` |
+| Skills constellation | `src/data/skills.ts` (layout coordinates in `src/components/skills/Constellation.tsx`) |
+| Images | `public/images/**` |
+| Resume PDF | `public/documents/` |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Every user-facing string is `{ en, es }`; English is the default, and the visitor's choice is stored in `localStorage` (`jm.lang`).
 
-## Learn More
+## Deploy to Vercel
 
-To learn more about Next.js, take a look at the following resources:
+1. Push this folder to a GitHub repository.
+2. In Vercel: **Add New → Project**, import the repository. The framework preset (Next.js) and defaults need no changes.
+3. Optional, recommended once you have a custom domain: add the environment variable `NEXT_PUBLIC_SITE_URL=https://your-domain.com` so canonical URLs, the sitemap and Open Graph tags use it. Without it, Vercel's production URL is used automatically (`VERCEL_PROJECT_PRODUCTION_URL`).
+4. Custom domain: **Project → Settings → Domains → Add**, then follow the DNS records Vercel shows.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Or from the CLI:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npx vercel        # preview
+npx vercel --prod # production
+```

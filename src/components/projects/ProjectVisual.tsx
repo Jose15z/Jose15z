@@ -56,7 +56,7 @@ export function ProjectVisual({ project, priority = false }: { project: Project;
         return (
           <div className="relative pb-[6%] pl-[12%]">
             <motion.div style={{ y: slow }}>
-              <BrowserFrame src={g[0].src} alt={alt(0)} host="CouplesTracker · local demo profile" preload={priority} />
+              <BrowserFrame src={g[0].src} alt={alt(0)} host="Couples Tracker · local demo profile" preload={priority} />
             </motion.div>
             <motion.div style={{ y: fast }} className="absolute bottom-0 left-0 w-[24%]">
               <PhoneFrame src={g[8]?.src ?? g[0].src} alt={alt(8)} />

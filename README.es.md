@@ -68,7 +68,7 @@ timeline
     2024 : Inicios de 2024 · Primer videojuego, Al Rescate (Unity · C#)
     2025 : Inicio del desarrollo de software independiente
          : Abr · Revisor de código con IA y evaluador de modelos en Outlier AI (Scale AI)
-    2026 : MacroMate, CouplesTracker y SGA en producción
+    2026 : MacroMate, Couples Tracker y SGA en producción
          : BikeGO, Tech Park UQ y Drift Detector
          : Sep · Fin del contrato con Outlier AI
     2028 : Grado previsto, Universidad del Quindío
@@ -94,7 +94,7 @@ Trabajé en proyectos de entrenamiento de IA y evaluación de ingeniería de sof
 
 Diseño, construyo y publico mis propios productos de principio a fin: desde el modelo de datos y la API hasta la interfaz, las pruebas y el despliegue.
 
-- Llevé productos full-stack a producción en Vercel, Render y Neon: MacroMate, CouplesTracker y SGA están en línea.
+- Llevé productos full-stack a producción en Vercel, Render y Neon: MacroMate, Couples Tracker y SGA están en línea.
 - Construí APIs REST con autenticación y autorización en Spring Boot y FastAPI, e integré servicios externos como Gemini y OpenFoodFacts.
 - Diseñé esquemas relacionales con migraciones versionadas y los probé con JUnit, Testcontainers y suites end-to-end en navegador.
 
@@ -133,9 +133,9 @@ Escanea un código de barras, busca un producto o fotografía un plato: MacroMat
 </details>
 
 <details>
-<summary><b>💞 CouplesTracker: app de pareja basada en el consentimiento, con privacidad garantizada por la API</b></summary>
+<summary><b>💞 Couples Tracker: app de pareja basada en el consentimiento, con privacidad garantizada por la API</b></summary>
 
-<a href="https://couplestracker.vercel.app"><img src="public/images/projects/couplestracker/dashboard.webp" alt="Inicio de CouplesTracker con relaciones, check-ins del día, una sugerencia contextual y la fase estimada del ciclo"></a>
+<a href="https://couplestracker.vercel.app"><img src="public/images/projects/couplestracker/dashboard.webp" alt="Inicio de Couples Tracker con relaciones, check-ins del día, una sugerencia contextual y la fase estimada del ciclo"></a>
 
 Sigue el ciclo de tu pareja con su consentimiento, los hitos de la relación y check-ins diarios, con sugerencias según el contexto.
 
@@ -254,12 +254,12 @@ Mi juego de primer semestre, y el proyecto donde programar se volvió algo que p
 
 | Habilidad | Usada en |
 | --- | --- |
-| Java · Spring Boot | CouplesTracker, BikeGO, Tech Park UQ, SGA |
+| Java · Spring Boot | Couples Tracker, BikeGO, Tech Park UQ, SGA |
 | Python | MacroMate (FastAPI), Drift Detector |
-| React | MacroMate, CouplesTracker, BikeGO, Tech Park UQ, SGA |
-| PostgreSQL | MacroMate, CouplesTracker, Tech Park UQ, SGA |
-| JUnit y Testcontainers | CouplesTracker, BikeGO, Tech Park UQ, SGA |
-| Docker | CouplesTracker, Tech Park UQ, SGA |
+| React | MacroMate, Couples Tracker, BikeGO, Tech Park UQ, SGA |
+| PostgreSQL | MacroMate, Couples Tracker, Tech Park UQ, SGA |
+| JUnit y Testcontainers | Couples Tracker, BikeGO, Tech Park UQ, SGA |
+| Docker | Couples Tracker, Tech Park UQ, SGA |
 | Gemini API · prompt engineering | MacroMate |
 | Evaluación de LLM | Trabajo profesional en Outlier AI |
 | C# · Unity | Al Rescate |

@@ -170,7 +170,7 @@ Sigue el ciclo de tu pareja con su consentimiento, los hitos de la relación y c
 <details>
 <summary><b>🚲 BikeGO: alquiler de bicicletas eléctricas trazado desde 42 requisitos hasta el código y las pruebas</b></summary>
 
-<img src="public/images/projects/bikego/map.webp" alt="Mapa de Armenia en BikeGO con estaciones, un radio de búsqueda de 1 km y bicicletas cercanas con su nivel de batería">
+<img src="public/images/projects/bikego/map.webp" alt="Pantalla Explorar de BikeGO: mapa de Armenia con bicicletas cercanas y su nivel de batería">
 
 Alquiler por QR, mapa de bicicletas cercanas sobre datos reales de OpenStreetMap, fin del viaje dentro de zonas permitidas, cobros con deudas y recibos, reporte de incidentes y mantenimiento de la flota.
 

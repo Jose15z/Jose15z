@@ -170,7 +170,7 @@ Track a partner's cycle with their consent, relationship milestones and daily ch
 <details>
 <summary><b>🚲 BikeGO: an e-bike rental platform traced from 42 requirements to code and tests</b></summary>
 
-<img src="public/images/projects/bikego/map.webp" alt="BikeGO map of Armenia with station markers, a 1 km search radius and nearby bikes with battery levels">
+<img src="public/images/projects/bikego/map.webp" alt="BikeGO explore screen: map of Armenia with nearby bikes and their battery levels">
 
 QR rentals, nearby-bike maps over real OpenStreetMap data, ride completion inside allowed zones, billing with debts and receipts, incident reports and fleet maintenance.
 

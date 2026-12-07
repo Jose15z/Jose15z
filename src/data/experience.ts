@@ -86,11 +86,17 @@ export type Certification = {
   name: L;
   issuer: string;
   issued: L;
-  expires: L;
-  url: string;
+  expires?: L;
+  url?: string;
 };
 
 export const certifications: Certification[] = [
+  {
+    id: "devsenior-fullstack",
+    name: { en: "Full Stack Empresarial con Spring Boot y Angular", es: "Full Stack Empresarial con Spring Boot y Angular" },
+    issuer: "Dev Senior Code",
+    issued: { en: "Aug 2025", es: "ago. 2025" },
+  },
   {
     id: "hubspot-inbound-sales",
     name: { en: "Inbound Sales", es: "Inbound Sales (ventas inbound)" },

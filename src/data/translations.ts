@@ -10,6 +10,7 @@ export const ui = {
     skills: { en: "Skills", es: "Habilidades" },
     contact: { en: "Contact", es: "Contacto" },
     resume: { en: "Resume", es: "CV" },
+    cv: { en: "CV", es: "Hoja de vida" },
     menu: { en: "Menu", es: "Menú" },
     close: { en: "Close", es: "Cerrar" },
     skip: { en: "Skip to content", es: "Saltar al contenido" },
@@ -80,6 +81,20 @@ export const ui = {
     certifications: { en: "Certifications", es: "Certificaciones" },
     validUntil: { en: "Valid until", es: "Vigente hasta" },
     viewCertificate: { en: "View certificate", es: "Ver certificado" },
+  },
+  cv: {
+    eyebrow: { en: "Curriculum vitae", es: "Hoja de vida" },
+    title: { en: "The whole CV, on one page.", es: "El CV completo, en una página." },
+    body: {
+      en: "The same text as the PDF, so you can read it without downloading anything.",
+      es: "El mismo texto del PDF, para leerlo sin descargar nada. Está en inglés, igual que el documento original.",
+    },
+    download: { en: "Download PDF", es: "Descargar PDF" },
+    profile: { en: "Profile", es: "Perfil" },
+    skills: { en: "Skills & Certifications", es: "Habilidades y certificaciones" },
+    experience: { en: "Experience", es: "Experiencia" },
+    projects: { en: "Selected Projects", es: "Proyectos seleccionados" },
+    education: { en: "Education & Languages", es: "Formación e idiomas" },
   },
   skills: {
     eyebrow: { en: "Skills", es: "Habilidades" },

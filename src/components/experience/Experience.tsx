@@ -116,9 +116,11 @@ export function Experience() {
                         <div>
                           <p className="text-lg font-medium tracking-tight text-ink">{t(c.name)}</p>
                           <p className="text-sm text-ink-2">
-                            {c.issuer} · {t(c.issued)} <span className="text-ink-3">· {t(ui.experience.validUntil)} {t(c.expires)}</span>
+                            {c.issuer} · {t(c.issued)}
+                            {c.expires && <span className="text-ink-3"> · {t(ui.experience.validUntil)} {t(c.expires)}</span>}
                           </p>
                         </div>
+                        {c.url && (
                         <a
                           href={c.url}
                           target="_blank"
@@ -129,6 +131,7 @@ export function Experience() {
                           {t(ui.experience.viewCertificate)}
                           <ArrowUpRight size={14} aria-hidden />
                         </a>
+                        )}
                       </li>
                     ))}
                   </ul>

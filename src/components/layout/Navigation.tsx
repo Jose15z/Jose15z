@@ -19,6 +19,7 @@ export const sections = [
   { id: "work", label: ui.nav.projects },
   { id: "experience", label: ui.nav.experience },
   { id: "skills", label: ui.nav.skills },
+  { id: "cv", label: ui.nav.cv },
   { id: "contact", label: ui.nav.contact },
 ] as const;
 

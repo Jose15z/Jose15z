@@ -80,3 +80,23 @@ export const education = {
   school: "Universidad del Quindío",
   period: { en: "Expected December 2028", es: "Grado previsto: diciembre de 2028" },
 };
+
+export type Certification = {
+  id: string;
+  name: L;
+  issuer: string;
+  issued: L;
+  expires: L;
+  url: string;
+};
+
+export const certifications: Certification[] = [
+  {
+    id: "hubspot-inbound-sales",
+    name: { en: "Inbound Sales", es: "Inbound Sales (ventas inbound)" },
+    issuer: "HubSpot Academy",
+    issued: { en: "Nov 2026", es: "nov. 2026" },
+    expires: { en: "Dec 2028", es: "dic. 2028" },
+    url: "/documents/HubSpot_Inbound_Sales_Certificate.pdf",
+  },
+];

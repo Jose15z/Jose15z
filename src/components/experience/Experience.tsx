@@ -2,8 +2,8 @@
 
 import { useRef } from "react";
 import { motion, useScroll, useSpring } from "motion/react";
-import { GraduationCap } from "lucide-react";
-import { experience, education } from "@/data/experience";
+import { Award, ArrowUpRight, GraduationCap } from "lucide-react";
+import { experience, education, certifications } from "@/data/experience";
 import { useLang } from "@/lib/i18n";
 import { ui } from "@/data/translations";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -100,6 +100,43 @@ export function Experience() {
             <p className="font-mono text-xs text-ink-2 sm:text-right">{t(education.period)}</p>
           </div>
         </Reveal>
+
+        {certifications.length > 0 && (
+          <Reveal className="mt-4 md:ml-[25%] md:pl-12">
+            <div className="rounded-3xl border border-line bg-bg-2/70 p-6 md:p-8">
+              <div className="flex items-start gap-4">
+                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-surface text-accent">
+                  <Award size={20} strokeWidth={1.6} aria-hidden />
+                </span>
+                <div className="min-w-0 flex-1">
+                  <p className="eyebrow mb-1.5 text-ink-3">{t(ui.experience.certifications)}</p>
+                  <ul className="divide-y divide-line">
+                    {certifications.map((c) => (
+                      <li key={c.id} className="flex flex-col gap-2 py-3 first:pt-0 last:pb-0 sm:flex-row sm:items-center sm:justify-between">
+                        <div>
+                          <p className="text-lg font-medium tracking-tight text-ink">{t(c.name)}</p>
+                          <p className="text-sm text-ink-2">
+                            {c.issuer} · {t(c.issued)} <span className="text-ink-3">· {t(ui.experience.validUntil)} {t(c.expires)}</span>
+                          </p>
+                        </div>
+                        <a
+                          href={c.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          data-cursor="link"
+                          className="inline-flex items-center gap-1 font-mono text-xs text-ink-2 transition-colors hover:text-accent"
+                        >
+                          {t(ui.experience.viewCertificate)}
+                          <ArrowUpRight size={14} aria-hidden />
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </Reveal>
+        )}
       </div>
     </section>
   );

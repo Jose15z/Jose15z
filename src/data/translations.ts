@@ -77,6 +77,9 @@ export const ui = {
     title: { en: "Where I've been doing the work.", es: "Dónde he estado haciendo el trabajo." },
     present: { en: "Present", es: "Actualidad" },
     education: { en: "Education", es: "Formación" },
+    certifications: { en: "Certifications", es: "Certificaciones" },
+    validUntil: { en: "Valid until", es: "Vigente hasta" },
+    viewCertificate: { en: "View certificate", es: "Ver certificado" },
   },
   skills: {
     eyebrow: { en: "Skills", es: "Habilidades" },

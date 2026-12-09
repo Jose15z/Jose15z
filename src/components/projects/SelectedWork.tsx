@@ -36,9 +36,10 @@ function ProjectLinks({ project, compact = false }: { project: Project; compact?
           className="inline-flex h-11 items-center gap-2 rounded-full border border-line-strong px-4 text-sm text-ink transition-colors hover:border-accent/70 hover:bg-accent/10"
         >
           <span className="h-1.5 w-1.5 rounded-full bg-[var(--ok)]" aria-hidden />
-          {t(ui.work.live)}
+          {project.liveLabel ? t(project.liveLabel) : t(ui.work.live)}
         </a>
       )}
+      {project.repo && (
       <a
         href={project.repo}
         target="_blank"
@@ -52,6 +53,7 @@ function ProjectLinks({ project, compact = false }: { project: Project; compact?
         <GithubIcon size={16} />
         {!compact && t(ui.work.code)}
       </a>
+      )}
     </div>
   );
 }

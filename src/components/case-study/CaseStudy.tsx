@@ -103,10 +103,11 @@ export function CaseStudy({ project, next }: { project: Project; next: Project }
                 className="group inline-flex h-12 items-center gap-2 rounded-full bg-ink px-6 text-sm font-medium text-[#0b0b10] transition-shadow hover:shadow-[0_0_0_5px_rgba(139,124,255,0.22)]"
               >
                 <span className="h-1.5 w-1.5 rounded-full bg-[#1f9d55]" aria-hidden />
-                {t(ui.work.live)}
+                {project.liveLabel ? t(project.liveLabel) : t(ui.work.live)}
                 <ArrowUpRight size={15} aria-hidden className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
               </a>
             )}
+            {project.repo && (
             <a
               href={project.repo}
               target="_blank"
@@ -116,6 +117,7 @@ export function CaseStudy({ project, next }: { project: Project; next: Project }
               <GithubIcon size={16} />
               {t(ui.work.code)}
             </a>
+            )}
             {project.extraLinks?.map((l) => (
               <a
                 key={l.href}
@@ -230,7 +232,7 @@ export function CaseStudy({ project, next }: { project: Project; next: Project }
                       aria-label={`${t(ui.gallery.open)}: ${t(g.alt)}`}
                       className="group relative block w-full overflow-hidden rounded-2xl border border-line bg-bg-2"
                     >
-                      <span className="relative block aspect-[16/10]">
+                      <span className="relative block" style={{ aspectRatio: `${g.width} / ${g.height}` }}>
                         <Image src={g.src} alt={t(g.alt)} fill sizes={k === 0 ? "(min-width:1024px) 60vw, 100vw" : "(min-width:1024px) 30vw, 50vw"} className="object-cover object-top transition-transform duration-700 ease-[var(--ease-out)] group-hover:scale-[1.03]" />
                       </span>
                       <span className="absolute right-3 top-3 flex h-9 w-9 items-center justify-center rounded-full bg-bg/70 text-ink opacity-0 backdrop-blur transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100">

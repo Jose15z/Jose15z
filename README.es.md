@@ -181,7 +181,7 @@ Alquiler por QR, mapa de bicicletas cercanas sobre datos reales de OpenStreetMap
 | 42 requisitos trazados | 25 escenarios E2E aprobados | 520 bicicletas en 52 estaciones |
 | :-: | :-: | :-: |
 
-`Java 17` `Spring Boot` `React + TS` `Leaflet` `H2` · Ingeniería de Software II, equipo de 2 · **[Código](https://github.com/Jose15z/bikego-prototipo)**
+`Java 17` `Spring Boot` `React + TS` `Leaflet` `H2` · Ingeniería de Software II, equipo de 2 · **[Demo en vivo](https://bikego-armenia.vercel.app)** · **[Código](https://github.com/Jose15z/bikego-prototipo)**
 </details>
 
 <details>
@@ -222,6 +222,20 @@ Mi juego de primer semestre, y el proyecto donde programar se volvió algo que p
 | :-: | :-: | :-: |
 
 `C#` `Unity` · Primer semestre, inicios de 2024 · **[Código](https://github.com/Jose15z/AlRescate-UnaAventuraCanina)**
+</details>
+
+<details>
+<summary><b>🐧 Penguin's Islands: un mundo social de pingüinos en Roblox</b></summary>
+<br>
+
+<a href="https://www.roblox.com/games/2728442311"><img src="public/images/projects/penguins-islands/island.webp" alt="Vista aérea del mapa de Penguin's Islands alrededor de Town, con los iglús, Ski Hill y el Dojo"></a>
+
+Un juego personal en Roblox, hecho por fans e inspirado en Club Penguin (sin relación con Disney). Los jugadores recorren una isla de zonas nevadas y salas, personalizan un pingüino, decoran iglús, siguen misiones y juegan minijuegos por monedas. Find Four, Mancala y Card-Jitsu también se juegan en línea contra otros jugadores. El servidor decide cada recompensa y cada resultado de partida.
+
+| 21 minijuegos | 23 salas + 16 zonas | 29 servicios de servidor |
+| :-: | :-: | :-: |
+
+`Luau` `Roblox Studio` `Rojo` `DataStoreService` · Proyecto personal, 2026 · **[Jugar en Roblox](https://www.roblox.com/games/2728442311)**
 </details>
 
 <p align="center"><a href="https://jose15z.vercel.app/#work"><b>→ Lee los casos de estudio completos en mi portafolio</b></a></p>

@@ -1,7 +1,7 @@
 import type { L } from "@/lib/i18n";
 
 export type FilterKey = "fullstack" | "backend" | "ai" | "data" | "game";
-export type VisualKind = "macromate" | "couplestracker" | "bikego" | "rescue" | "drift" | "techpark" | "sga";
+export type VisualKind = "macromate" | "couplestracker" | "bikego" | "rescue" | "drift" | "techpark" | "sga" | "penguins";
 
 export type ProjectImage = {
   src: string;
@@ -29,7 +29,9 @@ export type Project = {
   summary: L;
   stack: string[];
   live?: string;
-  repo: string;
+  /** Button text for the live link when "Live demo" doesn't fit (e.g. a game on Roblox). */
+  liveLabel?: L;
+  repo?: string;
   extraLinks?: { label: L; href: string }[];
   accent: string;
   visual: VisualKind;
@@ -46,6 +48,9 @@ export type Project = {
 
 const D = { width: 2000, height: 1250, device: "desktop" as const };
 const M = { width: 900, height: 1948, device: "mobile" as const };
+// Roblox captures keep the game viewport's own proportions.
+const RBX = { width: 1568, height: 768, device: "desktop" as const };
+const RBX_AERIAL = { width: 1920, height: 949, device: "desktop" as const };
 
 export const projects: Project[] = [
   {
@@ -281,6 +286,7 @@ export const projects: Project[] = [
       es: "Alquiler por QR, mapa de bicicletas cercanas sobre OpenStreetMap, cierre de viaje en zonas habilitadas, cobro con deudas y recibos, incidentes y mantenimiento de flota. Java 17 + Spring Boot con adaptadores de pago e IoT simulados detrás de interfaces.",
     },
     stack: ["Java 17", "Spring Boot 3.3", "Spring Data JPA", "H2", "React 18", "TypeScript", "Vite", "Leaflet", "JUnit", "Playwright"],
+    live: "https://bikego-armenia.vercel.app",
     repo: "https://github.com/Jose15z/bikego-prototipo",
     accent: "#4FB286",
     visual: "bikego",
@@ -718,6 +724,114 @@ export const projects: Project[] = [
       { value: "38", label: { en: "value objects in the domain", es: "objetos de valor en el dominio" } },
       { value: "495", label: { en: "backend test methods", es: "métodos de prueba en el backend" } },
       { value: "4", label: { en: "roles with distinct workspaces", es: "roles con espacios propios" } },
+    ],
+  },
+  {
+    slug: "penguins-islands",
+    number: "08",
+    name: "Penguin's Islands",
+    category: { en: "Roblox · Luau · Multiplayer game", es: "Roblox · Luau · Juego multijugador" },
+    filters: ["game"],
+    featured: false,
+    year: "2026",
+    context: {
+      en: "Personal project · fan-made, inspired by Club Penguin, not affiliated with Disney",
+      es: "Proyecto personal · hecho por fans, inspirado en Club Penguin, sin relación con Disney",
+    },
+    role: { en: "Solo: design, gameplay, server, UI and world building", es: "Solo: diseño, jugabilidad, servidor, interfaz y construcción del mundo" },
+    tagline: {
+      en: "A social penguin world on Roblox with 21 minigames, igloos, quests and online board games.",
+      es: "Un mundo social de pingüinos en Roblox con 21 minijuegos, iglús, misiones y juegos de mesa en línea.",
+    },
+    summary: {
+      en: "An island of 16 outdoor zones and 23 rooms with click-to-walk, a fixed three-quarter camera, penguin customization, shops, igloo decorating, quests and 21 minigames. The server is authoritative: 29 Luau services validate every action, pay coins under hourly caps and run player-vs-player matches.",
+      es: "Una isla de 16 zonas exteriores y 23 salas con clic para caminar, cámara fija de tres cuartos, personalización del pingüino, tiendas, decoración de iglús, misiones y 21 minijuegos. Manda el servidor: 29 servicios en Luau validan cada acción, pagan monedas con topes por hora y llevan partidas entre jugadores.",
+    },
+    stack: ["Luau", "Roblox Studio", "Rojo", "DataStoreService", "Remote events", "Procedural animation"],
+    live: "https://www.roblox.com/games/2728442311",
+    liveLabel: { en: "Play on Roblox", es: "Jugar en Roblox" },
+    accent: "#5BB8F5",
+    visual: "penguins",
+    cover: {
+      src: "/images/projects/penguins-islands/island.webp",
+      alt: {
+        en: "Aerial view of the island: Town with its coffee shop, night club and gift shop, the igloos, Ski Hill and the Dojo",
+        es: "Vista aérea de la isla: Town con la cafetería, la discoteca y la tienda de regalos, los iglús, Ski Hill y el Dojo",
+      },
+      ...RBX_AERIAL,
+    },
+    gallery: [
+      { src: "/images/projects/penguins-islands/island.webp", alt: { en: "Aerial view of the island around Town, with the igloos, Ski Hill, the Stadium and the Dojo", es: "Vista aérea de la isla alrededor de Town, con los iglús, Ski Hill, el estadio y el Dojo" }, ...RBX_AERIAL },
+      { src: "/images/projects/penguins-islands/title.webp", alt: { en: "Title screen with rotating illustrated backgrounds and the Customize penguin and Play now buttons", es: "Pantalla de título con fondos ilustrados que rotan y los botones para personalizar el pingüino y jugar" }, ...RBX },
+      { src: "/images/projects/penguins-islands/customize.webp", alt: { en: "Penguin customizer: color palette and tabs for head, face, neck, body, feet, back and hand items", es: "Personalizador del pingüino: paleta de colores y pestañas para cabeza, cara, cuello, cuerpo, pies, espalda y mano" }, ...RBX },
+      { src: "/images/projects/penguins-islands/town.webp", alt: { en: "Playing in Town: the player's penguin, the Rookie guide NPC, the zone label, coins and the bottom bar with emotes, snowball and chat", es: "Jugando en Town: el pingüino del jugador, el guía Rookie, el nombre de la zona, las monedas y la barra inferior con emotes, bola de nieve y chat" }, ...RBX },
+      { src: "/images/projects/penguins-islands/map.webp", alt: { en: "Illustrated island map with Places, Games, Shops and Pets tabs", es: "Mapa ilustrado de la isla con pestañas de lugares, juegos, tiendas y mascotas" }, ...RBX },
+      { src: "/images/projects/penguins-islands/cove.webp", alt: { en: "At the Cove's surf hut, the interaction prompt offers to start Catchin' Waves", es: "En la caseta de surf de la Cove, el aviso de interacción ofrece empezar Catchin' Waves" }, ...RBX },
+      { src: "/images/projects/penguins-islands/surf.webp", alt: { en: "Catchin' Waves in play: the penguin surfs the wave with score, timer, balance and pocket meters", es: "Catchin' Waves en juego: el pingüino surfea la ola con puntuación, tiempo y medidores de equilibrio y posición" }, ...RBX },
+      { src: "/images/projects/penguins-islands/plaza.webp", alt: { en: "Aerial view of the Plaza with the Pet Shop, the Stage and the Pizza Parlor next to the sea", es: "Vista aérea de la Plaza con la tienda de mascotas, el teatro y la pizzería junto al mar" }, ...RBX_AERIAL },
+    ],
+    overview: {
+      en: "Penguin's Islands is a social world where players walk an island of snowy zones, enter rooms through their doors, customize a penguin, decorate an igloo, follow quests and play minigames for coins. It is a personal project built entirely with Roblox parts and Luau, published on Roblox.",
+      es: "Penguin's Islands es un mundo social donde los jugadores recorren una isla de zonas nevadas, entran a las salas por sus puertas, personalizan un pingüino, decoran un iglú, siguen misiones y juegan minijuegos por monedas. Es un proyecto personal construido solo con piezas de Roblox y Luau, publicado en Roblox.",
+    },
+    objective: {
+      en: "Build a large multiplayer game that stays fair and maintainable: every reward decided on the server, every system behind a small module, and the whole world rebuildable from scripts.",
+      es: "Construir un juego multijugador grande que siga siendo justo y mantenible: cada recompensa la decide el servidor, cada sistema vive en un módulo pequeño y todo el mundo se puede reconstruir desde scripts.",
+    },
+    approach: [
+      { en: "One server Script and one LocalScript; everything else is a ModuleScript started by a loader in two phases (Init, then Start).", es: "Un solo Script de servidor y un solo LocalScript; todo lo demás son ModuleScripts que arranca un cargador en dos fases (Init y luego Start)." },
+      { en: "Source in Rojo-compatible folders, pushed to Studio by a tool, plus build scripts that generate the terrain, the penguin model, the world and the rooms.", es: "Código en carpetas compatibles con Rojo, subido a Studio con una herramienta, y scripts que generan el terreno, el modelo del pingüino, el mundo y las salas." },
+      { en: "All configurable content (rooms, items, shops, minigames, quests, events, audio) lives in data modules instead of code.", es: "Todo el contenido configurable (salas, objetos, tiendas, minijuegos, misiones, eventos, audio) vive en módulos de datos y no en el código." },
+    ],
+    architecture: [
+      { title: { en: "Client", es: "Cliente" }, items: ["31 controllers", "Click-to-walk camera", "Minigame screens", "Procedural penguin animation"] },
+      { title: { en: "Network", es: "Red" }, items: ["Remotes declared once", "Rate limits", "Server-side Guard checks"] },
+      { title: { en: "Server", es: "Servidor" }, items: ["29 services", "Match and minigame sessions", "Economy with hourly caps", "Event bus"] },
+      { title: { en: "Data", es: "Datos" }, items: ["DataStore with session lock", "Versioned schema", "Migrations"] },
+    ],
+    implementation: [
+      {
+        title: { en: "Online board games", es: "Juegos de mesa en línea" },
+        body: {
+          en: "Find Four, Mancala and Card-Jitsu can be played against the computer or another player through a queue or a direct challenge. The rules are pure Luau modules shared by server and client; the server keeps the match state, checks every move, runs the turn clock and pays the result.",
+          es: "Find Four, Mancala y Card-Jitsu se juegan contra la computadora o contra otro jugador, por cola o con un reto directo. Las reglas son módulos de Luau puro compartidos por servidor y cliente; el servidor guarda el estado de la partida, comprueba cada jugada, lleva el reloj de turno y paga el resultado.",
+        },
+      },
+      {
+        title: { en: "Minigame sessions the server can trust", es: "Sesiones de minijuego que el servidor puede creer" },
+        body: {
+          en: "A minigame only starts next to its machine, with a random token and seed. On finish the server rejects too-short runs, caps the score by elapsed time and applies per-game and total hourly coin limits.",
+          es: "Un minijuego solo empieza junto a su máquina, con un token y una semilla aleatorios. Al terminar, el servidor rechaza partidas demasiado cortas, limita la puntuación según el tiempo jugado y aplica topes de monedas por hora por juego y en total.",
+        },
+      },
+      {
+        title: { en: "A world built from scripts", es: "Un mundo construido desde scripts" },
+        body: {
+          en: "Terrain, the penguin model, clothing, outdoor zones and the 23 rooms are generated by build scripts, so a change to a room or a material can be rebuilt instead of edited by hand.",
+          es: "El terreno, el modelo del pingüino, la ropa, las zonas exteriores y las 23 salas los generan scripts, así que un cambio en una sala o un material se reconstruye en lugar de editarse a mano.",
+        },
+      },
+    ],
+    decisions: [
+      {
+        title: { en: "Clients send intentions, not results", es: "Los clientes envían intenciones, no resultados" },
+        body: {
+          en: "In versus matches clients only draw what they receive and send moves; the server decides. In solo games the client reports a score, but the server bounds it by time and caps the coins it pays.",
+          es: "En las partidas versus los clientes solo dibujan lo que reciben y envían jugadas; el servidor decide. En los juegos en solitario el cliente informa una puntuación, pero el servidor la acota por tiempo y limita las monedas que paga.",
+        },
+      },
+      {
+        title: { en: "An event bus to break cycles", es: "Un bus de eventos para romper ciclos" },
+        body: {
+          en: "Services call each other with plain requires, and switch to a shared event bus only where that would create circular dependencies, such as quests and rewards.",
+          es: "Los servicios se llaman con require directo y solo usan un bus de eventos compartido donde eso crearía dependencias circulares, como en misiones y recompensas.",
+        },
+      },
+    ],
+    facts: [
+      { value: "21", label: { en: "minigames", es: "minijuegos" } },
+      { value: "23", label: { en: "rooms plus 16 outdoor zones", es: "salas y 16 zonas exteriores" } },
+      { value: "29", label: { en: "server services in Luau", es: "servicios de servidor en Luau" } },
     ],
   },
 ];

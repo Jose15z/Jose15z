@@ -59,8 +59,8 @@ export const experience: Experience[] = [
     },
     points: [
       {
-        en: "Shipped full-stack products to production on Vercel, Render and Neon — MacroMate, Couples Tracker and SGA are live.",
-        es: "Llevé productos full-stack a producción en Vercel, Render y Neon: MacroMate, Couples Tracker y SGA están en línea.",
+        en: "Shipped full-stack products to production on Vercel, Render and Neon — MacroMate, Couples Tracker, SGA and BikeGO are live.",
+        es: "Llevé productos full-stack a producción en Vercel, Render y Neon: MacroMate, Couples Tracker, SGA y BikeGO están en línea.",
       },
       {
         en: "Built REST APIs with authentication and authorization in Spring Boot and FastAPI, and integrated external services like Gemini and OpenFoodFacts.",

@@ -181,7 +181,7 @@ QR rentals, nearby-bike maps over real OpenStreetMap data, ride completion insid
 | 42 requirements traced | 25 browser E2E scenarios passing | 520 bikes across 52 stations |
 | :-: | :-: | :-: |
 
-`Java 17` `Spring Boot` `React + TS` `Leaflet` `H2` · Software Engineering II, team of 2 · **[Code](https://github.com/Jose15z/bikego-prototipo)**
+`Java 17` `Spring Boot` `React + TS` `Leaflet` `H2` · Software Engineering II, team of 2 · **[Live demo](https://bikego-armenia.vercel.app)** · **[Code](https://github.com/Jose15z/bikego-prototipo)**
 </details>
 
 <details>
@@ -222,6 +222,20 @@ My first-semester game, and the project where programming became something I cou
 | :-: | :-: | :-: |
 
 `C#` `Unity` · First semester, early 2024 · **[Code](https://github.com/Jose15z/AlRescate-UnaAventuraCanina)**
+</details>
+
+<details>
+<summary><b>🐧 Penguin's Islands: a social penguin world on Roblox</b></summary>
+<br>
+
+<a href="https://www.roblox.com/games/2728442311"><img src="public/images/projects/penguins-islands/island.webp" alt="Aerial view of the Penguin's Islands map around Town, with the igloos, Ski Hill and the Dojo"></a>
+
+A personal Roblox game, fan-made and inspired by Club Penguin (not affiliated with Disney). Players walk an island of snowy zones and rooms, customize a penguin, decorate igloos, follow quests and play minigames for coins. Find Four, Mancala and Card-Jitsu can also be played online against other players. The server decides every reward and match result.
+
+| 21 minigames | 23 rooms + 16 zones | 29 server services |
+| :-: | :-: | :-: |
+
+`Luau` `Roblox Studio` `Rojo` `DataStoreService` · Personal project, 2026 · **[Play on Roblox](https://www.roblox.com/games/2728442311)**
 </details>
 
 <p align="center"><a href="https://jose15z.vercel.app/#work"><b>→ Read the full case studies on my portfolio</b></a></p>

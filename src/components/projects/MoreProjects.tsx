@@ -1,5 +1,7 @@
 "use client";
 
+import type React from "react";
+
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
@@ -67,9 +69,10 @@ export function MoreProjects() {
                     {p.live && (
                       <a href={p.live} target="_blank" rel="noopener noreferrer" className="inline-flex h-10 items-center gap-2 rounded-full border border-line-strong px-4 text-sm text-ink hover:border-accent/70">
                         <span className="h-1.5 w-1.5 rounded-full bg-[var(--ok)]" aria-hidden />
-                        {t(ui.work.live)}
+                        {p.liveLabel ? t(p.liveLabel) : t(ui.work.live)}
                       </a>
                     )}
+                    {p.repo && (
                     <a
                       href={p.repo}
                       target="_blank"
@@ -79,13 +82,19 @@ export function MoreProjects() {
                     >
                       <GithubIcon size={16} />
                     </a>
+                    )}
                   </div>
                 </div>
               </article>
             </Reveal>
           ))}
 
-          <Reveal className="lg:col-span-4" delay={0.1}>
+          {/* The GitHub tile stays in the right column next to every card, however many there are. */}
+          <div
+            className="lg:col-span-4 lg:col-start-9 lg:[grid-row:1/span_var(--rows)]"
+            style={{ "--rows": moreProjects.length } as React.CSSProperties}
+          >
+          <Reveal className="h-full" delay={0.1}>
             <a
               href={site.github}
               target="_blank"
@@ -102,6 +111,7 @@ export function MoreProjects() {
               </div>
             </a>
           </Reveal>
+          </div>
         </div>
       </div>
     </section>

@@ -41,6 +41,9 @@ export function CaseStudy({ project, next }: { project: Project; next: Project }
   const desktop = project.gallery.map((g, i) => ({ g, i })).filter((x) => x.g.device === "desktop");
   const mobile = project.gallery.map((g, i) => ({ g, i })).filter((x) => x.g.device === "mobile");
 
+  const minigames = project.minigames ?? [];
+  // The lightbox walks the gallery first, then the minigame captures.
+  const lightboxImages = [...project.gallery, ...minigames.map((m) => m.image)];
   const hasGallery = project.gallery.length > 0;
   const num = (i: number) => String(i).padStart(2, "0");
 
@@ -263,6 +266,32 @@ export function CaseStudy({ project, next }: { project: Project; next: Project }
                   </Reveal>
                 )}
               </div>
+              {minigames.length > 0 && (
+                <div className="mt-12">
+                  <h3 className="text-lg font-medium tracking-tight text-ink">
+                    {t(ui.caseStudy.minigames)} <span className="font-mono text-sm text-ink-3">({minigames.length})</span>
+                  </h3>
+                  <ul className="mt-5 grid grid-cols-2 gap-3 md:grid-cols-3">
+                    {minigames.map((m, k) => (
+                      <li key={m.image.src}>
+                        <button
+                          type="button"
+                          onClick={() => setOpen(project.gallery.length + k)}
+                          data-cursor="view"
+                          data-cursor-label={t(ui.cursor.open)}
+                          aria-label={`${t(ui.gallery.open)}: ${t(m.image.alt)}`}
+                          className="group block w-full overflow-hidden rounded-xl border border-line bg-bg-2 text-left"
+                        >
+                          <span className="relative block aspect-[16/10] bg-[#0b0c10]">
+                            <Image src={m.image.src} alt={t(m.image.alt)} fill sizes="(min-width:1024px) 20vw, (min-width:768px) 30vw, 50vw" className="object-contain transition-transform duration-700 ease-[var(--ease-out)] group-hover:scale-[1.04]" />
+                          </span>
+                          <span className="block px-3 py-2.5 text-sm text-ink">{m.name}</span>
+                        </button>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
               <p className="mt-5 text-xs text-ink-3">{t(ui.caseStudy.screenshotsNote)}</p>
             </Block>
           )}
@@ -309,7 +338,7 @@ export function CaseStudy({ project, next }: { project: Project; next: Project }
         </div>
       </Link>
 
-      <Lightbox images={project.gallery} index={open} onClose={() => setOpen(null)} onIndex={setOpen} title={project.name} />
+      <Lightbox images={lightboxImages} index={open} onClose={() => setOpen(null)} onIndex={setOpen} title={project.name} />
     </article>
   );
 }

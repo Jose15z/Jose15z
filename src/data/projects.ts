@@ -37,6 +37,8 @@ export type Project = {
   visual: VisualKind;
   cover?: ProjectImage;
   gallery: ProjectImage[];
+  /** Optional grid of named minigame captures shown under the gallery. */
+  minigames?: { name: string; image: ProjectImage }[];
   overview: L;
   objective: L;
   approach: L[];
@@ -51,6 +53,14 @@ const M = { width: 900, height: 1948, device: "mobile" as const };
 // Roblox captures keep the game viewport's own proportions.
 const RBX = { width: 1568, height: 768, device: "desktop" as const };
 const RBX_AERIAL = { width: 1920, height: 949, device: "desktop" as const };
+// Minigame captures cropped to the game itself: full scenes or the framed board.
+const MG_SCENE = { width: 1560, height: 700, device: "desktop" as const };
+const MG_BOARD = { width: 930, height: 705, device: "desktop" as const };
+const MG_WIDE = { width: 965, height: 710, device: "desktop" as const };
+const mg = (file: string, name: string, en: string, es: string, size: Omit<ProjectImage, "src" | "alt">) => ({
+  name,
+  image: { src: `/images/projects/penguins-islands/minigames/${file}.webp`, alt: { en: `${name}: ${en}`, es: `${name}: ${es}` }, ...size },
+});
 
 export const projects: Project[] = [
   {
@@ -769,6 +779,29 @@ export const projects: Project[] = [
       { src: "/images/projects/penguins-islands/cove.webp", alt: { en: "At the Cove's surf hut, the interaction prompt offers to start Catchin' Waves", es: "En la caseta de surf de la Cove, el aviso de interacción ofrece empezar Catchin' Waves" }, ...RBX },
       { src: "/images/projects/penguins-islands/surf.webp", alt: { en: "Catchin' Waves in play: the penguin surfs the wave with score, timer, balance and pocket meters", es: "Catchin' Waves en juego: el pingüino surfea la ola con puntuación, tiempo y medidores de equilibrio y posición" }, ...RBX },
       { src: "/images/projects/penguins-islands/plaza.webp", alt: { en: "Aerial view of the Plaza with the Pet Shop, the Stage and the Pizza Parlor next to the sea", es: "Vista aérea de la Plaza con la tienda de mascotas, el teatro y la pizzería junto al mar" }, ...RBX_AERIAL },
+    ],
+    minigames: [
+      mg("catchin-waves", "Catchin' Waves", "surfing the wave with balance and pocket meters", "surfeando la ola con medidores de equilibrio y posición", MG_SCENE),
+      mg("pizzatron", "Pizzatron 3000", "an order ticket, the conveyor belt and the seven topping bins", "la orden, la banda y los siete recipientes de ingredientes", MG_BOARD),
+      mg("bean-counters", "Bean Counters", "catching coffee bags thrown from the truck", "atrapando bolsas de café que lanzan desde el camión", MG_SCENE),
+      mg("smoothie-smash", "Smoothie Smash", "bouncing on fruit while orders roll by on the belt", "rebotando sobre la fruta mientras pasan los pedidos en la banda", MG_WIDE),
+      mg("ice-fishing", "Ice Fishing", "a hook under the ice, worms left and fish swimming by", "el anzuelo bajo el hielo, los gusanos que quedan y los peces", MG_BOARD),
+      mg("find-four", "Find Four", "a match against the Lodge champion", "una partida contra el campeón del Lodge", MG_BOARD),
+      mg("mancala", "Mancala", "the board mid-game after an extra turn", "el tablero a mitad de partida tras un turno extra", MG_BOARD),
+      mg("chess", "Chess", "a match with a turn clock", "una partida con reloj de turno", { width: 1010, height: 705, device: "desktop" }),
+      mg("card-jitsu", "Card-Jitsu", "choosing an element card against an opponent", "eligiendo una carta de elemento contra un rival", MG_SCENE),
+      mg("dance-contest", "Dance Contest", "arrows scrolling in four lanes next to the dancing penguin", "flechas en cuatro carriles junto al pingüino que baila", { width: 1035, height: 705, device: "desktop" }),
+      mg("thin-ice", "Thin Ice", "a level of ice tiles that melt behind the penguin", "un nivel de baldosas de hielo que se derriten detrás del pingüino", MG_BOARD),
+      mg("astro-barrier", "Astro Barrier", "a ship shooting through moving gaps at targets", "una nave disparando entre huecos móviles hacia los blancos", MG_BOARD),
+      mg("cart-surfer", "Cart Surfer", "riding a mine cart through the tunnel", "en un carrito por el túnel de la mina", MG_SCENE),
+      mg("puffle-roundup", "Puffle Roundup", "herding puffles into the pen before time runs out", "llevando puffles al corral antes de que se acabe el tiempo", MG_WIDE),
+      mg("puff-launch", "Puff Launch", "cannons and rings in the Blue Sky level", "cañones y anillos en el nivel Blue Sky", MG_SCENE),
+      mg("treasure-hunt", "Treasure Hunt", "digging squares on the map for coins and gems", "excavando casillas del mapa en busca de monedas y gemas", MG_BOARD),
+      mg("aqua-grabber", "Aqua Grabber", "a submarine with a claw collecting pearls", "un submarino con garra recogiendo perlas", MG_WIDE),
+      mg("hydro-hopper", "Hydro Hopper", "towed on a tube behind a speedboat", "remolcado en un flotador detrás de una lancha", MG_SCENE),
+      mg("jet-pack-adventure", "Jet Pack Adventure", "flying for coins while watching the fuel", "volando por monedas mientras se cuida el combustible", MG_BOARD),
+      mg("sled-racing", "Sled Racing", "crossing the last checkpoint of the hill race", "cruzando el último punto de control de la carrera", MG_SCENE),
+      mg("snowball-fight", "Snowball Fight", "two teams between the snow forts", "dos equipos entre los fuertes de nieve", MG_SCENE),
     ],
     overview: {
       en: "Penguin's Islands is a social world where players walk an island of snowy zones, enter rooms through their doors, customize a penguin, decorate an igloo, follow quests and play minigames for coins. It is a personal project built entirely with Roblox parts and Luau, published on Roblox.",

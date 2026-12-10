@@ -189,6 +189,7 @@ export const ui = {
     implementation: { en: "Implementation details", es: "Detalles de implementación" },
     technologies: { en: "Technologies", es: "Tecnologías" },
     gallery: { en: "Gallery", es: "Galería" },
+    minigames: { en: "Every minigame", es: "Todos los minijuegos" },
     decisions: { en: "Challenges & engineering decisions", es: "Retos y decisiones de ingeniería" },
     next: { en: "Next project", es: "Siguiente proyecto" },
     context: { en: "Context", es: "Contexto" },

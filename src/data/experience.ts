@@ -103,6 +103,5 @@ export const certifications: Certification[] = [
     issuer: "HubSpot Academy",
     issued: { en: "Nov 2026", es: "nov. 2026" },
     expires: { en: "Dec 2028", es: "dic. 2028" },
-    url: "/documents/HubSpot_Inbound_Sales_Certificate.pdf",
   },
 ];

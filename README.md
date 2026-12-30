@@ -117,9 +117,9 @@ Coursework projects featured below include BikeGO (Software Engineering II), Tec
 <details>
 <summary><b>🥗 MacroMate: a nutrition tracker that logs meals from a barcode, a search or a photo</b></summary>
 
-<a href="https://mcrmt.vercel.app"><img src="public/images/projects/macromate/dashboard.webp" alt="MacroMate dashboard with a calorie ring, macro progress bars, water tracking and today's meals"></a>
+<a href="https://mcrmt.vercel.app"><img src="public/images/projects/macromate/camp.webp" alt="MacroMate's camp of original creatures, with today's calories and macros, quests and the food log alongside"></a>
 
-Scan a barcode, search a product or photograph a plate: MacroMate turns it into calories and macros and tracks them against personal goals.
+Scan a barcode, search a product or photograph a plate: MacroMate turns it into calories and macros and tracks them against personal goals. An optional camp of original creatures sits beside the diary.
 
 - REST API in **FastAPI** with bearer-token auth, PBKDF2 password hashing and revocable opaque tokens.
 - Nutrition normalized per 100 g; macros are computed at read time, so correcting a food fixes every past entry.
@@ -135,9 +135,9 @@ Scan a barcode, search a product or photograph a plate: MacroMate turns it into 
 <details>
 <summary><b>💞 Couples Tracker: a consent-first relationship app where privacy is enforced by the API</b></summary>
 
-<a href="https://couplestracker.vercel.app"><img src="public/images/projects/couplestracker/dashboard.webp" alt="Couples Tracker home showing relationships, today's check-ins, a contextual suggestion and estimated cycle phase"></a>
+<a href="https://couplestracker.vercel.app"><img src="public/images/projects/couplestracker/home.webp" alt="Couples Tracker home inside its device-style frame, with the relationship card, check-in streak and upcoming dates"></a>
 
-Track a partner's cycle with their consent, relationship milestones and daily check-ins, with context-aware suggestions.
+Track a partner's cycle with their consent, relationship milestones and daily check-ins, with context-aware suggestions, in an interface that works like a pocket dex.
 
 - Layered **Spring Boot 3.5** backend; every query is filtered by the authenticated user.
 - A foreign resource answers **404, not 403**, so IDs can't be probed.
@@ -145,7 +145,7 @@ Track a partner's cycle with their consent, relationship milestones and daily ch
 - Short-lived JWT access tokens plus hashed, rotating, revocable refresh tokens; login rate limiting.
 - Integration tests on real PostgreSQL via **Testcontainers**, covering IDOR, consent and opt-in rules.
 
-| 10 Flyway migrations | 2 consent scopes | 15 min access-token lifetime |
+| 11 Flyway migrations | 2 consent scopes | 15 min access-token lifetime |
 | :-: | :-: | :-: |
 
 `Java` `Spring Boot` `Spring Security` `React + TS` `PostgreSQL` `Flyway` `Testcontainers` · Independent product, 2026 · **[Live demo](https://couplestracker.vercel.app)** · **[Code](https://github.com/Jose15z/CouplesTracker)**

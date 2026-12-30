@@ -34,6 +34,8 @@ export function ProjectVisual({ project, priority = false }: { project: Project;
   const g = project.gallery;
   const alt = (i: number) => (g[i] ? t(g[i].alt) : project.name);
 
+  const phone = g.findIndex((x) => x.device === "mobile");
+
   const body = (() => {
     switch (project.visual) {
       case "macromate":
@@ -43,7 +45,7 @@ export function ProjectVisual({ project, priority = false }: { project: Project;
               <BrowserFrame src={g[0].src} alt={alt(0)} host="MacroMate · local demo account" preload={priority} />
             </motion.div>
             <motion.div style={{ y: fast }} className="absolute bottom-0 right-0 w-[26%]">
-              <PhoneFrame src={g[6].src} alt={alt(6)} />
+              <PhoneFrame src={g[phone]?.src ?? g[0].src} alt={alt(phone)} />
             </motion.div>
             <motion.div style={{ y: fast }} className="absolute -left-2 bottom-[18%] hidden md:block">
               <Chip>
@@ -59,7 +61,7 @@ export function ProjectVisual({ project, priority = false }: { project: Project;
               <BrowserFrame src={g[0].src} alt={alt(0)} host="Couples Tracker · local demo profile" preload={priority} />
             </motion.div>
             <motion.div style={{ y: fast }} className="absolute bottom-0 left-0 w-[24%]">
-              <PhoneFrame src={g[8]?.src ?? g[0].src} alt={alt(8)} />
+              <PhoneFrame src={g[phone]?.src ?? g[0].src} alt={alt(phone)} />
             </motion.div>
             <motion.div style={{ y: fast }} className="absolute right-3 top-[14%] hidden flex-col items-end gap-2 md:flex">
               <Chip>JWT · 15 min</Chip>

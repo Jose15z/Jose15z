@@ -68,7 +68,7 @@ timeline
     2024 : Inicios de 2024 · Primer videojuego, Al Rescate (Unity · C#)
     2025 : Inicio del desarrollo de software independiente
          : Abr · Revisor de código con IA y evaluador de modelos en Outlier AI (Scale AI)
-    2026 : MacroMate, Couples Tracker y SGA en producción
+    2026 : Macro Garden, Couples Tracker y SGA en producción
          : BikeGO, Tech Park UQ y Drift Detector
          : Sep · Fin del contrato con Outlier AI
     2028 : Grado previsto, Universidad del Quindío
@@ -94,7 +94,7 @@ Trabajé en proyectos de entrenamiento de IA y evaluación de ingeniería de sof
 
 Diseño, construyo y publico mis propios productos de principio a fin: desde el modelo de datos y la API hasta la interfaz, las pruebas y el despliegue.
 
-- Llevé productos full-stack a producción en Vercel, Render y Neon: MacroMate, Couples Tracker y SGA están en línea.
+- Llevé productos full-stack a producción en Vercel, Render y Neon: Macro Garden, Couples Tracker y SGA están en línea.
 - Construí APIs REST con autenticación y autorización en Spring Boot y FastAPI, e integré servicios externos como Gemini y OpenFoodFacts.
 - Diseñé esquemas relacionales con migraciones versionadas y los probé con JUnit, Testcontainers y suites end-to-end en navegador.
 
@@ -115,11 +115,11 @@ Entre los proyectos de curso que aparecen abajo están BikeGO (Ingeniería de So
 > Productos, sistemas y experimentos que he construido en el camino. Despliega un proyecto para ver qué hace y cómo está construido.
 
 <details>
-<summary><b>🥗 MacroMate: registra comidas desde un código de barras, una búsqueda o una foto</b></summary>
+<summary><b>🥗 Macro Garden: registra comidas desde un código de barras, una búsqueda o una foto</b></summary>
 
-<a href="https://mcrmt.vercel.app"><img src="public/images/projects/macromate/camp.webp" alt="Campamento de MacroMate con criaturas originales, las calorías y macros del día, las misiones y el registro de comida"></a>
+<a href="https://mcrmt.vercel.app"><img src="public/images/projects/macro-garden/camp.webp" alt="Campamento de Macro Garden con criaturas originales, las calorías y macros del día, las misiones y el registro de comida"></a>
 
-Escanea un código de barras, busca un producto o fotografía un plato: MacroMate lo convierte en calorías y macros y los compara con tus metas personales. Junto al diario hay un campamento opcional de criaturas originales.
+Escanea un código de barras, busca un producto o fotografía un plato: Macro Garden lo convierte en calorías y macros y los compara con tus metas personales. Junto al diario hay un campamento opcional de criaturas originales.
 
 - API REST en **FastAPI** con autenticación por token, contraseñas con PBKDF2 y tokens opacos revocables.
 - Nutrición normalizada por 100 g; los macros se calculan al leer, así que corregir un alimento arregla todas las entradas anteriores.
@@ -269,12 +269,12 @@ Un juego personal en Roblox, hecho por fans e inspirado en Club Penguin (sin rel
 | Habilidad | Usada en |
 | --- | --- |
 | Java · Spring Boot | Couples Tracker, BikeGO, Tech Park UQ, SGA |
-| Python | MacroMate (FastAPI), Drift Detector |
-| React | MacroMate, Couples Tracker, BikeGO, Tech Park UQ, SGA |
-| PostgreSQL | MacroMate, Couples Tracker, Tech Park UQ, SGA |
+| Python | Macro Garden (FastAPI), Drift Detector |
+| React | Macro Garden, Couples Tracker, BikeGO, Tech Park UQ, SGA |
+| PostgreSQL | Macro Garden, Couples Tracker, Tech Park UQ, SGA |
 | JUnit y Testcontainers | Couples Tracker, BikeGO, Tech Park UQ, SGA |
 | Docker | Couples Tracker, Tech Park UQ, SGA |
-| Gemini API · prompt engineering | MacroMate |
+| Gemini API · prompt engineering | Macro Garden |
 | Evaluación de LLM | Trabajo profesional en Outlier AI |
 | C# · Unity | Al Rescate |
 </details>

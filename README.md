@@ -68,7 +68,7 @@ timeline
     2024 : Early 2024 · First-semester game, Al Rescate (Unity · C#)
     2025 : Started independent software development
          : Apr · AI Code Reviewer & Model Evaluator at Outlier AI (Scale AI)
-    2026 : Shipped MacroMate, Couples Tracker and SGA to production
+    2026 : Shipped Macro Garden, Couples Tracker and SGA to production
          : BikeGO, Tech Park UQ and Drift Detector
          : Sep · Outlier AI contract ends
     2028 : Expected graduation, Universidad del Quindío
@@ -94,7 +94,7 @@ I worked on AI training and software-engineering evaluation projects: reviewing 
 
 I design, build and ship my own products end to end, from data model and API to interface, tests and deployment.
 
-- Shipped full-stack products to production on Vercel, Render and Neon. MacroMate, Couples Tracker and SGA are live.
+- Shipped full-stack products to production on Vercel, Render and Neon. Macro Garden, Couples Tracker and SGA are live.
 - Built REST APIs with authentication and authorization in Spring Boot and FastAPI, and integrated external services like Gemini and OpenFoodFacts.
 - Designed relational schemas with versioned migrations, and tested them with JUnit, Testcontainers and browser end-to-end suites.
 
@@ -115,11 +115,11 @@ Coursework projects featured below include BikeGO (Software Engineering II), Tec
 > Products, systems and experiments I've built along the way. Expand a project to see what it does and how it's built.
 
 <details>
-<summary><b>🥗 MacroMate: a nutrition tracker that logs meals from a barcode, a search or a photo</b></summary>
+<summary><b>🥗 Macro Garden: a nutrition tracker that logs meals from a barcode, a search or a photo</b></summary>
 
-<a href="https://mcrmt.vercel.app"><img src="public/images/projects/macromate/camp.webp" alt="MacroMate's camp of original creatures, with today's calories and macros, quests and the food log alongside"></a>
+<a href="https://mcrmt.vercel.app"><img src="public/images/projects/macro-garden/camp.webp" alt="Macro Garden's camp of original creatures, with today's calories and macros, quests and the food log alongside"></a>
 
-Scan a barcode, search a product or photograph a plate: MacroMate turns it into calories and macros and tracks them against personal goals. An optional camp of original creatures sits beside the diary.
+Scan a barcode, search a product or photograph a plate: Macro Garden turns it into calories and macros and tracks them against personal goals. An optional camp of original creatures sits beside the diary.
 
 - REST API in **FastAPI** with bearer-token auth, PBKDF2 password hashing and revocable opaque tokens.
 - Nutrition normalized per 100 g; macros are computed at read time, so correcting a food fixes every past entry.
@@ -269,12 +269,12 @@ A personal Roblox game, fan-made and inspired by Club Penguin (not affiliated wi
 | Skill | Used in |
 | --- | --- |
 | Java · Spring Boot | Couples Tracker, BikeGO, Tech Park UQ, SGA |
-| Python | MacroMate (FastAPI), Drift Detector |
-| React | MacroMate, Couples Tracker, BikeGO, Tech Park UQ, SGA |
-| PostgreSQL | MacroMate, Couples Tracker, Tech Park UQ, SGA |
+| Python | Macro Garden (FastAPI), Drift Detector |
+| React | Macro Garden, Couples Tracker, BikeGO, Tech Park UQ, SGA |
+| PostgreSQL | Macro Garden, Couples Tracker, Tech Park UQ, SGA |
 | JUnit & Testcontainers | Couples Tracker, BikeGO, Tech Park UQ, SGA |
 | Docker | Couples Tracker, Tech Park UQ, SGA |
-| Gemini API · prompt engineering | MacroMate |
+| Gemini API · prompt engineering | Macro Garden |
 | LLM evaluation | Professional work at Outlier AI |
 | C# · Unity | Al Rescate |
 </details>

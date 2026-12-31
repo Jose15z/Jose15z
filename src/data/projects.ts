@@ -1,7 +1,7 @@
 import type { L } from "@/lib/i18n";
 
 export type FilterKey = "fullstack" | "backend" | "ai" | "data" | "game";
-export type VisualKind = "macromate" | "couplestracker" | "bikego" | "rescue" | "drift" | "techpark" | "sga" | "penguins";
+export type VisualKind = "macro-garden" | "couplestracker" | "bikego" | "rescue" | "drift" | "techpark" | "sga" | "penguins";
 
 export type ProjectImage = {
   src: string;
@@ -64,9 +64,9 @@ const mg = (file: string, name: string, en: string, es: string, size: Omit<Proje
 
 export const projects: Project[] = [
   {
-    slug: "macromate",
+    slug: "macro-garden",
     number: "01",
-    name: "MacroMate",
+    name: "Macro Garden",
     category: { en: "Full-stack · AI · Nutrition", es: "Full-stack · IA · Nutrición" },
     filters: ["fullstack", "backend", "ai"],
     featured: true,
@@ -78,38 +78,38 @@ export const projects: Project[] = [
       es: "Un registro de nutrición que anota comidas desde un código de barras, una búsqueda o una foto.",
     },
     summary: {
-      en: "Scan a barcode, search a product or photograph a plate: MacroMate turns it into calories and macros and tracks them against personal goals, next to an optional camp of original creatures. FastAPI backend, React SPA, PostgreSQL on Neon and AI photo recognition with Gemini.",
-      es: "Escanea un código de barras, busca un producto o fotografía un plato: MacroMate lo convierte en calorías y macros y los compara con tus metas, junto a un campamento opcional de criaturas originales. Backend en FastAPI, SPA en React, PostgreSQL en Neon y reconocimiento de fotos con Gemini.",
+      en: "Scan a barcode, search a product or photograph a plate: Macro Garden turns it into calories and macros and tracks them against personal goals, next to an optional camp of original creatures. FastAPI backend, React SPA, PostgreSQL on Neon and AI photo recognition with Gemini.",
+      es: "Escanea un código de barras, busca un producto o fotografía un plato: Macro Garden lo convierte en calorías y macros y los compara con tus metas, junto a un campamento opcional de criaturas originales. Backend en FastAPI, SPA en React, PostgreSQL en Neon y reconocimiento de fotos con Gemini.",
     },
     stack: ["React 19", "Vite", "Python", "FastAPI", "PostgreSQL", "Neon", "Gemini API", "OpenFoodFacts", "Vercel", "Render"],
     live: "https://mcrmt.vercel.app",
     repo: "https://github.com/Jose15z/macromate",
     accent: "#3DDC97",
-    visual: "macromate",
+    visual: "macro-garden",
     cover: {
-      src: "/images/projects/macromate/camp.webp",
+      src: "/images/projects/macro-garden/camp.webp",
       alt: {
-        en: "MacroMate's camp: original creatures around a picnic mat, with today's calories and macros, quests and the food log alongside",
-        es: "El campamento de MacroMate: criaturas originales alrededor de un mantel, con las calorías y macros del día, las misiones y el registro de comida al lado",
+        en: "Macro Garden's camp: original creatures around a picnic mat, with today's calories and macros, quests and the food log alongside",
+        es: "El campamento de Macro Garden: criaturas originales alrededor de un mantel, con las calorías y macros del día, las misiones y el registro de comida al lado",
       },
       ...D,
     },
     gallery: [
-      { src: "/images/projects/macromate/camp.webp", alt: { en: "Camp: the player's creatures around the picnic mat, with today's food, quests and the bag alongside", es: "Campamento: las criaturas alrededor del mantel, con la comida del día, las misiones y la mochila al lado" }, ...D },
-      { src: "/images/projects/macromate/today.webp", alt: { en: "Today view with the calorie ring, macro targets, water and quick-log actions", es: "Vista de hoy con el anillo de calorías, metas de macros, agua y accesos rápidos" }, ...D },
-      { src: "/images/projects/macromate/food-diary.webp", alt: { en: "Food diary grouped by meal with per-food macros and a day-total panel", es: "Diario agrupado por comida con macros por alimento y un panel con el total del día" }, ...D },
-      { src: "/images/projects/macromate/reports.webp", alt: { en: "Progress view with averages, logging streak, calories per day and a day-by-day table with CSV and JSON export", es: "Vista de progreso con promedios, racha, calorías por día y una tabla diaria con exportación a CSV y JSON" }, ...D },
-      { src: "/images/projects/macromate/nutrients.webp", alt: { en: "Nutrition view: where calories come from, targets, a per-meal breakdown and protein over the last 7 days", es: "Vista de nutrición: de dónde vienen las calorías, metas, desglose por comida y proteína de los últimos 7 días" }, ...D },
-      { src: "/images/projects/macromate/matepedia.webp", alt: { en: "Matepedia: the creature collection, with friendship hearts and silhouettes for those not met yet", es: "Matepedia: la colección de criaturas, con corazones de amistad y siluetas de las que faltan por conocer" }, ...D },
-      { src: "/images/projects/macromate/kitchen.webp", alt: { en: "Camp kitchen with the week's craving and dishes to cook for the creatures", es: "Cocina del campamento con el antojo de la semana y platos para las criaturas" }, ...D },
-      { src: "/images/projects/macromate/sign-in.webp", alt: { en: "Sign-in screen opening onto the camp", es: "Inicio de sesión con el campamento de fondo" }, ...D },
-      { src: "/images/projects/macromate/mobile-camp.webp", alt: { en: "Mobile camp with today's food and the bottom navigation", es: "Campamento en móvil con la comida del día y la navegación inferior" }, ...M },
-      { src: "/images/projects/macromate/mobile-food-diary.webp", alt: { en: "Mobile food diary", es: "Diario de comidas en móvil" }, ...M },
-      { src: "/images/projects/macromate/mobile-matepedia.webp", alt: { en: "Mobile creature collection", es: "Colección de criaturas en móvil" }, ...M },
+      { src: "/images/projects/macro-garden/camp.webp", alt: { en: "Camp: the player's creatures around the picnic mat, with today's food, quests and the bag alongside", es: "Campamento: las criaturas alrededor del mantel, con la comida del día, las misiones y la mochila al lado" }, ...D },
+      { src: "/images/projects/macro-garden/today.webp", alt: { en: "Today view with the calorie ring, macro targets, water and quick-log actions", es: "Vista de hoy con el anillo de calorías, metas de macros, agua y accesos rápidos" }, ...D },
+      { src: "/images/projects/macro-garden/food-diary.webp", alt: { en: "Food diary grouped by meal with per-food macros and a day-total panel", es: "Diario agrupado por comida con macros por alimento y un panel con el total del día" }, ...D },
+      { src: "/images/projects/macro-garden/reports.webp", alt: { en: "Progress view with averages, logging streak, calories per day and a day-by-day table with CSV and JSON export", es: "Vista de progreso con promedios, racha, calorías por día y una tabla diaria con exportación a CSV y JSON" }, ...D },
+      { src: "/images/projects/macro-garden/nutrients.webp", alt: { en: "Nutrition view: where calories come from, targets, a per-meal breakdown and protein over the last 7 days", es: "Vista de nutrición: de dónde vienen las calorías, metas, desglose por comida y proteína de los últimos 7 días" }, ...D },
+      { src: "/images/projects/macro-garden/matepedia.webp", alt: { en: "Matepedia: the creature collection, with friendship hearts and silhouettes for those not met yet", es: "Matepedia: la colección de criaturas, con corazones de amistad y siluetas de las que faltan por conocer" }, ...D },
+      { src: "/images/projects/macro-garden/kitchen.webp", alt: { en: "Camp kitchen with the week's craving and dishes to cook for the creatures", es: "Cocina del campamento con el antojo de la semana y platos para las criaturas" }, ...D },
+      { src: "/images/projects/macro-garden/sign-in.webp", alt: { en: "Sign-in screen opening onto the camp", es: "Inicio de sesión con el campamento de fondo" }, ...D },
+      { src: "/images/projects/macro-garden/mobile-camp.webp", alt: { en: "Mobile camp with today's food and the bottom navigation", es: "Campamento en móvil con la comida del día y la navegación inferior" }, ...M },
+      { src: "/images/projects/macro-garden/mobile-food-diary.webp", alt: { en: "Mobile food diary", es: "Diario de comidas en móvil" }, ...M },
+      { src: "/images/projects/macro-garden/mobile-matepedia.webp", alt: { en: "Mobile creature collection", es: "Colección de criaturas en móvil" }, ...M },
     ],
     overview: {
-      en: "MacroMate is a mobile-first nutrition tracker. Foods come from three sources — OpenFoodFacts barcode lookups, manual entries and AI photo recognition — and land in a daily diary organized by meal, with totals, a calorie ring and progress against personal targets. It also includes a progress view with streaks and weight trends, reusable recipes, CSV and JSON export, English/Spanish and installable PWA support. An optional camp of 22 creature forms, with cooking, quests and three minigames, sits beside the diary; its rewards never depend on how much you eat.",
-      es: "MacroMate es un registro de nutrición pensado primero para móvil. Los alimentos llegan de tres fuentes — códigos de barras vía OpenFoodFacts, entradas manuales y reconocimiento de fotos con IA — y se guardan en un diario por comida, con totales, anillo de calorías y progreso frente a metas personales. Incluye vista de progreso con rachas y peso, recetas reutilizables, exportación CSV y JSON, inglés/español y soporte PWA instalable. Junto al diario hay un campamento opcional con 22 formas de criaturas, cocina, misiones y tres minijuegos; sus recompensas nunca dependen de cuánto comes.",
+      en: "Macro Garden is a mobile-first nutrition tracker. Foods come from three sources — OpenFoodFacts barcode lookups, manual entries and AI photo recognition — and land in a daily diary organized by meal, with totals, a calorie ring and progress against personal targets. It also includes a progress view with streaks and weight trends, reusable recipes, CSV and JSON export, English/Spanish and installable PWA support. An optional camp of 22 creature forms, with cooking, quests and three minigames, sits beside the diary; its rewards never depend on how much you eat.",
+      es: "Macro Garden es un registro de nutrición pensado primero para móvil. Los alimentos llegan de tres fuentes — códigos de barras vía OpenFoodFacts, entradas manuales y reconocimiento de fotos con IA — y se guardan en un diario por comida, con totales, anillo de calorías y progreso frente a metas personales. Incluye vista de progreso con rachas y peso, recetas reutilizables, exportación CSV y JSON, inglés/español y soporte PWA instalable. Junto al diario hay un campamento opcional con 22 formas de criaturas, cocina, misiones y tres minijuegos; sus recompensas nunca dependen de cuánto comes.",
     },
     objective: {
       en: "Make logging food fast enough that people actually keep doing it, without sacrificing accuracy: every AI estimate stays editable before it is saved, and nutrition is stored in one normalized place.",

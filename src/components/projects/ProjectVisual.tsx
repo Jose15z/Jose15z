@@ -38,11 +38,11 @@ export function ProjectVisual({ project, priority = false }: { project: Project;
 
   const body = (() => {
     switch (project.visual) {
-      case "macromate":
+      case "macro-garden":
         return (
           <div className="relative pb-[8%] pr-[10%]">
             <motion.div style={{ y: slow }}>
-              <BrowserFrame src={g[0].src} alt={alt(0)} host="MacroMate · local demo account" preload={priority} />
+              <BrowserFrame src={g[0].src} alt={alt(0)} host="Macro Garden · local demo account" preload={priority} />
             </motion.div>
             <motion.div style={{ y: fast }} className="absolute bottom-0 right-0 w-[26%]">
               <PhoneFrame src={g[phone]?.src ?? g[0].src} alt={alt(phone)} />

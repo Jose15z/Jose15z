@@ -70,7 +70,7 @@ export const resume = {
       ],
     },
     {
-      title: "MacroMate | Nutrition Tracker with AI Food Recognition",
+      title: "Macro Garden | Nutrition Tracker with AI Food Recognition",
       meta: [],
       link: { label: "GitHub", href: "https://github.com/Jose15z/macromate" },
       stack: "Python, FastAPI, React, PostgreSQL, Gemini API, OpenFoodFacts, Vercel, Render",
